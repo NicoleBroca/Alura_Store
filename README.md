@@ -18,7 +18,7 @@ Este proyecto fue creado a partir de un curso de Alura Latam con el fin de pract
 
 ## Abrir y ejecutar el proyecto:
 
-Descarga los archivos que se encuentran en el repositorio, posteriormente, abre en tu explorador Google Colab, es un cuaderno digital donde podrás visualizar y correr el código. 
+Descarga el archivo con extensión .ipynb que se encuentra en el repositorio, posteriormente, abre en tu explorador Google Colab, es un cuaderno digital donde podrás visualizar y correr el código. 
 
 Inicia sesión con tu cuenta de Google y en Archivo selecciona Abrir bloc de notas, ahí podrás subir el archivo que acabas de descargar.
 
